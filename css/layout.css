@@ -1,0 +1,360 @@
+@charset "utf-8";
+
+/* index 페이지 전용 스타일 — 공통 스타일은 common.css 참조 */
+
+/* 메인 배너 */
+#ad_1 {
+	width: 100%;
+	height: 873px;
+	position: relative;
+	top: 80px;
+	background: url("../img/main_ad.jpg") fixed;
+	background-size: contain;
+}
+#ad_1 div {
+	width: 1100px;
+	height: 280px;
+	position: relative;
+	top: 296px;
+	margin: 0 auto;
+	text-align: center;
+}
+#ad_1 div h3 {
+	width: 1100px;
+	height: 70px;
+	position: relative;
+	top: 45px;
+	line-height: 70px;
+	font-size: 50px;
+	font-weight: 300;
+	text-align: center;
+	letter-spacing: 10px;
+	color: #fff;
+}
+#ad_1 div p {
+	width: 478px;
+	margin: 0 auto;
+	margin-top: 60px;
+	text-align: center;
+	line-height: 30px;
+	font-size: 20px;
+	font-weight: 200;
+	color: white;
+}
+
+/* 타입 소개 */
+#type_wrap {
+	width: 1280px;
+	margin: 0 auto;
+	margin-top: 200px;
+	background-image: url("../img/type.jpg");
+	background-repeat: no-repeat;
+}
+#type_wrap > div {
+	width: 100%;
+	height: 390px;
+	background: rgba(0,0,0,0.5);
+}
+#type_text_wrap {
+	width: 1280px;
+	height: 390px;
+	margin: 0 auto;
+}
+.type_border {
+	height: 350px;
+	margin-left: 20px;
+	margin-top: 20px;
+	float: left;
+	border-left: 1px solid white;
+}
+.type_text {
+	width: 384px;
+	height: 350px;
+	margin-top: 20px;
+	margin-left: 20px;
+	text-align: center;
+	border: 1px solid white;
+	float: left;
+}
+.type_text h4 {
+	margin-top: 110px;
+	font-size: 48px;
+	color: #fff;
+}
+.type_text > div {
+	width: 40px;
+	margin: 0 auto;
+	margin-top: 40px;
+	margin-bottom: 30px;
+	border-top: 1px solid white;
+}
+.type_text p {
+	width: 260px;
+	margin: 0 auto;
+	font-size: 16px;
+	font-weight: 100;
+	line-height: 22px;
+	color: #fff;
+}
+#type_text_wrap::after { content: ""; display: block; clear: both; }
+
+/* 메뉴 슬라이드 */
+#menu_wrap {
+	width: 1280px;
+	height: 726px;
+	position: relative;
+	margin: 0 auto;
+	margin-top: 200px;
+}
+#slide_wrap {
+	width: 1126px;
+	height: 726px;
+	position: absolute;
+}
+#slide_wrap div {
+	width: 1126px;
+	height: 726px;
+	background-size: cover;
+	background-position: center;
+	background-image: url("../img/menu_pic01.jpg");
+	transition: 0.7s;
+}
+#slide_contents {
+	width: 610px;
+	height: 530px;
+	background-color: #fff;
+	position: absolute;
+	top: 98px;
+	right: 0;
+}
+#slide_title {
+	width: 470px;
+	height: 100px;
+	margin-top: 70px;
+	margin-left: 100px;
+	overflow: hidden;
+}
+#slide_title li span {
+	width: 60px;
+	height: 15px;
+	line-height: 30px;
+	display: block;
+	font-size: 18px;
+	color: #292929;
+}
+#slide_title li h5 {
+	width: 550px;
+	height: 50px;
+	line-height: 42px;
+	margin-top: 30px;
+	font-size: 50px;
+	font-weight: 700;
+	color: black;
+}
+#slide_title li { display: none; }
+#slide_title .title_open { display: block; }
+
+/* 숫자 순서 */
+#order_wrap {
+	width: 450px;
+	margin-top: 150px;
+	margin-left: 100px;
+}
+#order_wrap::after { content: ""; display: block; clear: both; }
+#order_wrap li {
+	width: 40px;
+	height: 40px;
+	margin-left: 10px;
+	font-size: 20px;
+	text-align: center;
+	line-height: 40px;
+	display: block;
+	float: left;
+}
+#order_wrap li:nth-child(1) { margin-left: 0; }
+#order_wrap li a { color: #b8b8b8; }
+#order_wrap .order_open a {
+	width: 40px;
+	height: 40px;
+	color: #292929;
+	display: block;
+	border: 2px solid #292929;
+	border-radius: 25px;
+}
+#slide_text {
+	width: 450px;
+	height: 50px;
+	margin-left: 100px;
+	margin-top: 65px;
+	font-size: 14px;
+	overflow: hidden;
+}
+#slide_text span { width: 450px; line-height: 15px; display: none; }
+#slide_text .text_open { display: block; }
+
+/* 화살표 */
+#arrow_wrap {
+	width: 560px;
+	height: 30px;
+	right: 0;
+	font-size: 30px;
+	line-height: 30px;
+	text-align: center;
+	position: absolute;
+	top: 220px;
+}
+#arrow_left { float: left; }
+#arrow_right { float: right; }
+
+/* 브랜드 스토리 배너 */
+#ad_2 {
+	width: 100%;
+	height: 564px;
+	margin-top: 250px;
+	background: url("../img/brand_story.jpg") fixed;
+}
+#ad_2 div {
+	width: 1000px;
+	height: 280px;
+	position: relative;
+	top: 142px;
+	margin: 0 auto;
+}
+#ad_2 div h3 {
+	width: 1100px;
+	height: 70px;
+	position: relative;
+	top: 45px;
+	line-height: 70px;
+	font-size: 50px;
+	font-weight: 300;
+	text-align: center;
+	letter-spacing: 10px;
+	color: #fff;
+}
+#ad_2 div p {
+	width: 1000px;
+	margin: 0 auto;
+	margin-top: 60px;
+	text-align: center;
+	line-height: 30px;
+	font-size: 20px;
+	font-weight: 200;
+	color: white;
+}
+
+.clearfix::after { content: ""; display: block; clear: both; }
+
+/* 오피셜 */
+#official_title_wrap {
+	width: 385px;
+	height: 60px;
+	margin: 0 auto;
+	margin-top: 100px;
+}
+#official_title_wrap div {
+	width: 40px;
+	height: 40px;
+	background-image: url("../img/icon_instagram_color.svg");
+	background-size: cover;
+	float: left;
+}
+#official_title_wrap h4 {
+	float: left;
+	height: 40px;
+	margin-left: 10px;
+	font-size: 37px;
+	font-weight: 400;
+	line-height: 40px;
+}
+#official_title_wrap h4 span { font-weight: 600; }
+#official_wrap p {
+	width: 500px;
+	height: 85px;
+	display: block;
+	font-size: 20px;
+	font-weight: 300;
+	margin: 0 auto;
+	margin-top: 20px;
+	text-align: center;
+	color: #222;
+}
+#official_pic {
+	width: 1280px;
+	height: 300px;
+	margin: 0 auto;
+	margin-top: 50px;
+}
+#official_pic div {
+	width: 360px;
+	height: 360px;
+	float: left;
+	margin-left: 100px;
+	background-size: cover;
+}
+#official_pic div:nth-child(1) { background-image: url("../img/official_01.jpg"); margin-left: 0; }
+#official_pic div:nth-child(2) { background-image: url("../img/official_02.jpg"); }
+#official_pic div:nth-child(3) { background-image: url("../img/official_03.jpg"); }
+
+/* ============================================================
+   태블릿 (≤1279px)
+   ============================================================ */
+@media (max-width: 1279px) {
+	#type_wrap { width: 100%; }
+	#type_text_wrap { width: 100%; }
+	.type_text { width: calc(33% - 20px); }
+
+	#menu_wrap { width: 100%; }
+	#slide_wrap { width: 55%; }
+	#slide_wrap div { width: 100%; }
+	#slide_contents { width: 45%; }
+
+	#official_pic { width: 100%; }
+	#official_pic div { width: 28%; margin-left: 4%; }
+	#official_pic div:nth-child(1) { margin-left: 4%; }
+}
+
+/* ============================================================
+   모바일 (≤767px)
+   ============================================================ */
+@media (max-width: 767px) {
+	/* 메인 배너 */
+	#ad_1 { height: 300px; top: 60px; background-attachment: scroll; background-size: cover; }
+	#ad_1 div { width: 90%; top: 40px; height: auto; }
+	#ad_1 div h3 { width: 100%; font-size: 28px; letter-spacing: 4px; top: 0; height: auto; line-height: 1.3; }
+	#ad_1 div p { width: 100%; font-size: 14px; margin-top: 20px; }
+
+	/* 타입 소개 */
+	#type_wrap { width: 100%; margin-top: 80px; }
+	#type_text_wrap { width: 100%; height: auto; display: flex; flex-direction: column; }
+	.type_text { width: calc(100% - 40px); height: auto; padding: 30px 0; margin: 10px 20px; float: none; }
+	.type_text h4 { margin-top: 0; font-size: 32px; }
+	.type_border { display: none; }
+
+	/* 메뉴 슬라이드 */
+	#menu_wrap { width: 100%; height: auto; margin-top: 60px; display: flex; flex-direction: column; }
+	#slide_wrap { width: 100%; height: 250px; position: relative; }
+	#slide_wrap div { width: 100%; height: 250px; }
+	#slide_contents { width: 100%; height: auto; position: relative; top: auto; right: auto; }
+	#slide_title { width: 90%; margin: 30px auto 0; }
+	#slide_title li h5 { font-size: 28px; height: auto; line-height: 1.2; width: 100%; }
+	#order_wrap { width: 90%; margin: 20px auto 0; }
+	#slide_text { width: 90%; margin: 20px auto; height: auto; }
+	#slide_text span { width: 100%; line-height: 1.6; }
+	#arrow_wrap { width: 100%; position: relative; top: auto; padding: 10px 0 20px; }
+	#arrow_left { margin-left: 20px; }
+	#arrow_right { margin-right: 20px; }
+
+	/* 브랜드 스토리 배너 */
+	#ad_2 { height: auto; padding: 60px 0; background-attachment: scroll; margin-top: 60px; }
+	#ad_2 div { width: 90%; top: 0; height: auto; }
+	#ad_2 div h3 { width: 100%; font-size: 28px; letter-spacing: 4px; top: 0; height: auto; line-height: 1.3; }
+	#ad_2 div p { width: 100%; font-size: 14px; margin-top: 20px; }
+
+	/* 오피셜 */
+	#official_title_wrap { width: 90%; }
+	#official_wrap p { width: 90%; font-size: 15px; }
+	#official_pic { width: 100%; height: auto; margin-top: 20px; padding: 0 16px; display: flex; flex-direction: column; align-items: center; }
+	#official_pic div { width: 90%; height: 240px; float: none; margin-left: 0; margin-bottom: 12px; }
+	#official_pic div:nth-child(1) { margin-left: 0; }
+}

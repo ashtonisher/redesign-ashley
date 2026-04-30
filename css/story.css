@@ -1,0 +1,155 @@
+@charset "utf-8";
+
+/* story 페이지 전용 스타일 — 공통 스타일은 common.css 참조 */
+
+/* 상단 배너 */
+#ad_1 {
+	width: 100%;
+	height: 682px;
+	position: relative;
+	background: url("../img/top_img.jpg") fixed;
+	background-size: cover;
+}
+#ad_1 div {
+	width: 100%;
+	height: 682px;
+	background-color: rgba(0,0,0,0.5);
+	text-align: center;
+}
+#ad_1 div h3 {
+	position: relative;
+	top: 300px;
+	line-height: 100px;
+	font-size: 123px;
+	font-weight: 700;
+	text-align: center;
+	color: #fff;
+}
+
+/* content */
+#content {
+	width: 964px;
+	margin: 0 auto;
+	margin-top: 200px;
+	text-align: center;
+}
+#content .img, #content .text { float: left; }
+#content .group::after { content: ""; display: block; clear: both; }
+#content .group { height: 520px; }
+
+#content .group:nth-child(1) .text {
+	width: 324px;
+	margin-top: 100px;
+	margin-left: 245px;
+}
+#content .group:nth-child(1) .img {
+	width: 370px;
+	height: 520px;
+	background-image: url("../img/content_1.jpg");
+}
+#content .group:nth-child(2) .text {
+	width: 260px;
+	margin-top: 120px;
+	margin-left: 75px;
+}
+#content .group:nth-child(2) .img {
+	width: 370px;
+	height: 520px;
+	margin-left: 258px;
+	background-image: url("../img/content_3.jpg");
+}
+
+#content h4 {
+	width: 188px;
+	margin: 0 auto;
+	line-height: 48px;
+	font-size: 44px;
+	color: black;
+}
+#content .text > p {
+	margin-top: 40px;
+	font-size: 16px;
+	line-height: 30px;
+	color: black;
+}
+#content .group:nth-child(2) { margin-top: 160px; }
+
+/* 중간 배너 */
+#ad_2 {
+	width: 100%;
+	height: 420px;
+	margin-top: 200px;
+	background: url("../img/ad_2.jpg") fixed;
+	background-size: cover;
+}
+
+/* 하단 텍스트 */
+#bottom {
+	width: 630px;
+	margin: 0 auto;
+	text-align: center;
+	margin-top: 150px;
+	margin-bottom: 100px;
+}
+#bottom p:nth-child(1) {
+	width: 570px;
+	margin: 0 auto;
+	font-size: 48px;
+	line-height: 70px;
+	color: black;
+}
+#bottom p:nth-child(2) {
+	margin-top: 40px;
+	font-size: 20px;
+	font-weight: 300;
+	color: black;
+}
+
+/* ============================================================
+   태블릿 (≤1279px)
+   ============================================================ */
+@media (max-width: 1279px) {
+	#content { width: 90%; }
+	#content .group { height: auto; }
+	#content .group:nth-child(1) .img,
+	#content .group:nth-child(2) .img { width: 45%; height: 400px; }
+	#content .group:nth-child(1) .text { width: 45%; margin-left: 5%; margin-top: 80px; }
+	#content .group:nth-child(2) .text { width: 40%; margin-left: 5%; margin-top: 80px; }
+	#content .group:nth-child(2) .img { margin-left: 5%; }
+	#bottom { width: 90%; }
+	#bottom p:nth-child(1) { width: 100%; font-size: 36px; }
+}
+
+/* ============================================================
+   모바일 (≤767px)
+   ============================================================ */
+@media (max-width: 767px) {
+	/* 상단 배너 */
+	#ad_1 { height: 300px; background-attachment: scroll; }
+	#ad_1 div { height: 300px; }
+	#ad_1 div h3 { top: 100px; font-size: 52px; }
+
+	/* 콘텐츠 */
+	#content { width: 100%; margin-top: 60px; padding: 0 16px; }
+	#content .group { height: auto; display: flex; flex-direction: column; }
+	#content .group:nth-child(2) { margin-top: 60px; flex-direction: column-reverse; }
+
+	#content .group:nth-child(1) .img,
+	#content .group:nth-child(2) .img {
+		width: 100%; height: 260px; margin-left: 0; float: none;
+	}
+	#content .group:nth-child(1) .text,
+	#content .group:nth-child(2) .text {
+		width: 100%; margin-left: 0; margin-top: 30px; float: none; text-align: left;
+	}
+	#content h4 { width: auto; font-size: 28px; margin: 0; }
+	#content .text > p { font-size: 14px; line-height: 24px; }
+
+	/* 중간 배너 */
+	#ad_2 { height: 200px; background-attachment: scroll; margin-top: 60px; }
+
+	/* 하단 텍스트 */
+	#bottom { width: 90%; margin-top: 60px; }
+	#bottom p:nth-child(1) { width: 100%; font-size: 24px; line-height: 1.4; }
+	#bottom p:nth-child(2) { font-size: 14px; margin-top: 20px; }
+}

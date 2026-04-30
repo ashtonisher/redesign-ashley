@@ -1,0 +1,119 @@
+@charset "utf-8";
+@import url('https://fonts.googleapis.com/css?family=Noto+Sans+KR:100,300,400,500,700,900&subset=korean');
+
+body { background:#fff; font-family:'Noto Sans KR', 'gulim', sans-serif; font-size:12px; color:#5b5b5b; line-height:100%; font-weight:normal; padding:0; margin:0; }
+html, body { width:100%; height:100%; letter-spacing:0; }
+div, p, ul, li, table, th, td, textarea, input, span, form, h1, h2, h3, h4, h5, h6, dt, dl, dd, em, sup { padding:0; margin:0; }
+ul, ol, dl, dd, dt, li { list-style-type:none; margin:0; padding:0; line-height:100%; font-size:12px; color:#5b5b5b; letter-spacing:0; }
+form, fieldset, p { margin:0; padding:0; border:0; }
+img { border:0; vertical-align:middle; outline:none; }
+a, a:link, a:visited, a:active { color:#575757; text-decoration:none; letter-spacing:-0.8px; }
+* { margin:0; padding:0; box-sizing:border-box; }
+
+#wrap { width:100%; font-family:'Noto Sans KR', sans-serif; }
+
+/* ---- 헤더 ---- */
+#header_wrap { width:100%; height:80px; background-color:#fff; border-bottom:1px solid #ddd; position:fixed; z-index:100; }
+header { width:1280px; height:80px; margin:0 auto; }
+#logo { width:186px; height:80px; float:left; }
+#logo img { height:50px; margin-top:15px; margin-left:10px; }
+
+nav { width:555px; height:80px; text-align:center; margin-left:220px; float:left; }
+.one { height:80px; }
+.one > li { float:left; width:95px; font-size:10px; line-height:80px; }
+.one::after { content:""; display:block; clear:both; }
+.one a { letter-spacing:-1px; }
+.two { width:150px; height:220px; margin-top:1px; background:rgba(0,0,0,0.6); display:none; position:absolute; z-index:200; }
+.two li { width:150px; height:40px; line-height:58px; font-size:14px; text-align:left; padding-left:20px; }
+.two li a { color:#fff; }
+.one > li:hover .two { display:block; }
+#membership { margin-left:20px; }
+#store { margin-left:60px; }
+#nav_4 { width:170px; height:140px; }
+
+#join { width:110px; height:80px; float:right; }
+#join li { width:45px; height:80px; font-size:12px; text-align:right; font-weight:bold; line-height:80px; margin-right:20px; float:left; }
+#join li:nth-child(2) { margin-right:0; }
+header a:hover { color:#575757; text-decoration:underline; }
+
+/* ---- 햄버거 버튼 ---- */
+#hamburger { display:none; flex-direction:column; justify-content:space-between; width:28px; height:20px; background:none; border:none; cursor:pointer; padding:0; float:right; margin-top:30px; margin-right:16px; }
+#hamburger span { display:block; width:100%; height:2px; background:#333; transition:0.3s; }
+#hamburger.active span:nth-child(1) { transform:translateY(9px) rotate(45deg); }
+#hamburger.active span:nth-child(2) { opacity:0; }
+#hamburger.active span:nth-child(3) { transform:translateY(-9px) rotate(-45deg); }
+
+/* ---- 모바일 드로어 ---- */
+#mobile_nav { display:none; position:fixed; top:80px; left:0; width:100%; background:#fff; z-index:99; border-top:1px solid #ddd; box-shadow:0 4px 8px rgba(0,0,0,0.1); max-height:calc(100vh - 80px); overflow-y:auto; }
+#mobile_nav.open { display:block; }
+#mobile_nav > ul > li > a { display:block; padding:14px 20px; font-size:14px; font-weight:600; border-bottom:1px solid #eee; color:#333; }
+#mobile_nav > ul > li > ul { background:#f9f9f9; }
+#mobile_nav > ul > li > ul > li > a { display:block; padding:10px 20px 10px 36px; font-size:13px; color:#555; border-bottom:1px solid #eee; }
+#mobile_join { padding:16px 20px; display:flex; gap:12px; }
+#mobile_join a { font-size:13px; font-weight:600; color:#333; }
+
+/* ---- 푸터 ---- */
+footer { width:100%; background-color:#373737; }
+#footer_top_wrap { width:100%; height:50px; background-color:#2d2d2d; }
+#footer_top { width:1180px; height:50px; margin:0 auto; }
+#footer_top li { height:14px; text-align:center; float:left; margin-top:18px; margin-left:10px; line-height:14px; }
+#footer_top li div { height:14px; border-right:1px solid #575757; }
+#footer_top li:nth-child(1) { margin-left:0; }
+#footer_top li a { color:#7d7d7d; }
+#footer_bottom_wrap { width:100%; margin-top:33px; }
+#footer_bottom { width:1180px; height:100px; margin:0 auto; }
+#footer_bottom img { width:130px; height:43px; }
+#footer_info { width:700px; color:#999; line-height:26px; margin-left:75px; }
+#footer_info span { margin-left:15px; }
+#footer_info span:nth-child(1), #footer_info span:nth-child(4), #footer_info span:nth-child(6), #footer_info span:nth-child(9) { margin-left:0; }
+#footer_info span a { font-weight:500; color:#bcbcbc; margin-left:0; }
+#name { color:#bcbcbc; font-weight:500; }
+#footer_btn { width:194px; height:30px; }
+#footer_btn li { width:90px; height:28px; margin-left:10px; border:1px solid #bcbcbc; text-align:center; line-height:28px; color:#dcdcdc; }
+#footer_btn li:nth-child(1) { margin-left:0; }
+#footer_sns { width:116px; height:36px; margin-top:15px; }
+#footer_sns li { width:27px; height:27px; margin-left:4px; }
+#footer_sns li:nth-child(1) { margin-left:27px; }
+#footer_sns li img { width:27px; height:27px; display:block; }
+#footer_bottom img, #footer_info, #footer_btn li, #footer_sns li { float:left; }
+#footer_btn, #footer_sns { float:right; }
+.clearfix::after { content:""; display:block; clear:both; }
+
+/* ============================================================
+   반응형 공통 — 태블릿 (≤1279px)
+   ============================================================ */
+@media (max-width:1279px) {
+	header { width:100%; padding:0 20px; }
+	nav { width:auto; margin-left:20px; }
+	#footer_top { width:100%; padding:0 20px; }
+	#footer_bottom { width:100%; padding:0 20px; }
+	#footer_info { width:50%; }
+}
+
+/* ============================================================
+   반응형 공통 — 모바일 (≤767px)
+   ============================================================ */
+@media (max-width:767px) {
+	#header_wrap { height:60px; }
+	header { width:100%; height:60px; padding:0; }
+	#logo { width:140px; height:60px; }
+	#logo img { height:36px; margin-top:12px; margin-left:12px; }
+	nav { display:none; }
+	#join { display:none; }
+	#hamburger { display:flex; margin-top:20px; }
+	#mobile_nav { top:60px; max-height:calc(100vh - 60px); }
+
+	footer { margin-top:60px; }
+	#footer_top_wrap { height:auto; }
+	#footer_top { width:100%; padding:10px 16px; display:flex; flex-wrap:wrap; }
+	#footer_top li { margin-left:6px; margin-top:8px; }
+	#footer_top li div { display:none; }
+	#footer_bottom_wrap { margin-top:20px; }
+	#footer_bottom { width:100%; padding:0 16px 20px; height:auto; }
+	#footer_bottom img { width:100px; height:auto; float:none; display:block; margin-bottom:12px; }
+	#footer_info { width:100%; float:none; margin-left:0; margin-bottom:16px; }
+	#footer_right { float:none; }
+	#footer_btn { width:100%; margin-bottom:12px; }
+	#footer_btn li { float:left; }
+	#footer_sns { float:none; }
+}

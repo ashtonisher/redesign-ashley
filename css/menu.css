@@ -1,0 +1,188 @@
+@charset "utf-8";
+
+/* menu 페이지 전용 스타일 — 공통 스타일은 common.css 참조 */
+
+/*con_1*/
+#con_1 {
+	width: 100%;
+	height: 682px;
+	background: url("../img/main_1.jpg") fixed;
+	background-size: cover;
+}
+.body_wrap { width: 1180px; margin: 0 auto; }
+h3 {
+	font-size: 123px;
+	line-height: 682px;
+	color: #fff;
+	letter-spacing: -3px;
+	font-weight: 900;
+	text-align: center;
+}
+
+/*con_2*/
+#con_2 { width: 100%; height: 685px; background-color: #fff; }
+#img_1 { width: 578px; height: 280px; background-image: url("../img/food_1.jpg"); }
+.title {
+	width: 575px;
+	height: 277px;
+	border: 1px solid #8d8d8d;
+	margin-left: 20px;
+}
+h4 {
+	font-size: 40px;
+	line-height: 45px;
+	text-align: center;
+	letter-spacing: -2px;
+	color: #000;
+	margin-top: 50px;
+}
+.title p {
+	width: 385px;
+	font-size: 15px;
+	line-height: 19px;
+	color: #000;
+	font-weight: 700;
+	letter-spacing: -1px;
+	text-align: center;
+	margin: 0 auto;
+	margin-top: 52px;
+}
+.title span { color: #970b0a; }
+#img_3, #img_2, #img_1, .title { float: left; }
+.text_wrap {
+	width: 1180px;
+	height: 500px;
+	margin: 0 auto;
+	position: relative;
+	top: 95px;
+}
+#con_2_text_wrap {
+	width: 1180px;
+	height: 500px;
+	margin: 0 auto;
+	position: relative;
+	top: 95px;
+}
+
+h5 {
+	font-size: 18px;
+	font-weight: 900;
+	letter-spacing: -1px;
+	line-height: 20px;
+	color: #515151;
+	float: left;
+}
+h5 span:nth-child(1), .sub_title { font-size: 16px; font-weight: 700; }
+.small { font-weight: 700; font-size: 14px; }
+.text_left p, .text_right p {
+	font-size: 13px;
+	line-height: 17px;
+	letter-spacing: -1px;
+	float: right;
+}
+.text_right { margin-left: 20px; }
+.text_left, .text_right {
+	width: 578px;
+	height: 58px;
+	border-bottom: 1px dotted #676767;
+	float: left;
+}
+.text_top, .text_bottom {
+	width: 1180px;
+	height: 80px;
+	position: relative;
+	top: 50px;
+}
+.text_bottom { top: 70px; }
+.text_wrap::after, .text_top::after, .text_bottom::after { content: ""; display: block; clear: both; }
+
+/*back_1*/
+#back_1 { width: 100%; height: 670px; background: url("../img/back_1.jpg") fixed; background-size: cover; }
+
+/*con_3*/
+#con_3 { width: 100%; height: 685px; background-color: #fff; }
+#img_2 { width: 578px; height: 280px; background-image: url("../img/food_2.jpg"); }
+
+/*con_4*/
+#con_4 { width: 100%; height: 685px; background-color: #fff; }
+#img_3 { width: 578px; height: 280px; background-image: url("../img/food_3.jpg"); }
+
+/*back_2*/
+#back_2 { width: 100%; height: 670px; background: url("../img/back_2.jpg") fixed; background-size: cover; }
+
+/*back_3*/
+#back_3 { width: 100%; height: 670px; background: url("../img/back_3.jpg") fixed; background-size: cover; }
+
+/* 텍스트 정렬 보정 */
+#aaa { padding-right: 25px; }
+#bbb { padding-right: 11px; }
+#ccc { padding-right: 32px; }
+
+/* ============================================================
+   태블릿 (≤1279px)
+   ============================================================ */
+@media (max-width: 1279px) {
+	.body_wrap { width: 100%; padding: 0 20px; }
+	#con_2_text_wrap, .text_wrap { width: 100%; padding: 0 20px; }
+	.text_top, .text_bottom { width: 100%; }
+	.text_left, .text_right { width: calc(50% - 10px); }
+	#img_1, #img_2, #img_3 { width: 45%; }
+	.title { width: calc(55% - 20px); }
+}
+
+/* ============================================================
+   모바일 (≤767px)
+   ============================================================ */
+@media (max-width: 767px) {
+	/* con_1 히어로 */
+	#con_1 { height: 300px; background-attachment: scroll; }
+	h3 { font-size: 56px; line-height: 300px; }
+
+	/* con_2/3/4 공통 — 세로 스택 */
+	#con_2, #con_3, #con_4 { height: auto; padding-bottom: 40px; }
+
+	#con_2_text_wrap, .text_wrap {
+		width: 100%;
+		height: auto;
+		padding: 20px 16px 0;
+		top: 0;
+		position: static;
+	}
+
+	#img_1, #img_2, #img_3 {
+		width: 100%;
+		height: 220px;
+		float: none;
+	}
+	.title {
+		width: 100%;
+		height: auto;
+		margin-left: 0;
+		margin-top: 16px;
+		padding-bottom: 20px;
+		float: none;
+	}
+	h4 { font-size: 28px; margin-top: 24px; }
+	.title p { width: 90%; font-size: 13px; margin-top: 20px; }
+
+	.text_top, .text_bottom {
+		width: 100%;
+		height: auto;
+		position: static;
+		top: auto;
+		margin-top: 16px;
+	}
+	.text_left, .text_right {
+		width: 100%;
+		height: auto;
+		float: none;
+		padding: 12px 0;
+		margin-left: 0;
+	}
+	h5 { float: none; font-size: 15px; }
+	.text_left p, .text_right p { float: none; font-size: 12px; margin-top: 6px; }
+	#aaa, #bbb, #ccc { padding-right: 0; }
+
+	/* 배경 이미지 섹션 */
+	#back_1, #back_2, #back_3 { height: 200px; background-attachment: scroll; }
+}
